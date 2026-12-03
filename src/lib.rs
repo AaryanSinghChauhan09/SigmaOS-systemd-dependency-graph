@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-systemd-dependency-graph: systemd dependency graph component model.
 //!
 //! Real implementation: graphs, events, validation, deterministic storage.
