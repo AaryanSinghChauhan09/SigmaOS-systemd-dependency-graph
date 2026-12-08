@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-systemd-dependency-graph — systemd dependency graph CLI.
 //!
 //! Commands:
