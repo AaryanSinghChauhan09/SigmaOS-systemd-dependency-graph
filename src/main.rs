@@ -19,8 +19,7 @@ use std::path::PathBuf;
 use std::process::ExitCode;
 
 use systemd_dependency_graph::{
-    graph_from_unit_dirs, live_dep_tree, live_deps, normalize_install, requirement_closure,
-    DepKind,
+    graph_from_unit_dirs, live_dep_tree, live_deps, normalize_install, requirement_closure, DepKind,
 };
 
 fn fail(msg: impl std::fmt::Display) -> ExitCode {
