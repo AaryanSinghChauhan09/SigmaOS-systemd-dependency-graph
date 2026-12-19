@@ -1,6 +1,6 @@
 ---
 name: sigmaos-systemd-dependency-graph-maintenance
-description: Maintain SigmaOS-systemd-dependency-graph (system): systemd dependency graph
+description: "Maintain SigmaOS-systemd-dependency-graph (system): systemd dependency graph"
 ---
 
 # SigmaOS-systemd-dependency-graph Maintenance & Parity Skill
