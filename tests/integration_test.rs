@@ -1,10 +1,16 @@
-// Integration test for SigmaOS-systemd-dependency-graph
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 
-use systemd_dependency_graph as _;
+use systemd_dependency_graph::parse_unit_deps;
 
 #[test]
-fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+fn parse_unit_deps_extracts_requires_and_wants() {
+    // Arrange
+    let unit = "[Unit]\nRequires=network.target\nWants=dbus.service\n";
+
+    // Act
+    let edges = parse_unit_deps("sigma.service", unit);
+
+    // Assert
+    assert!(edges.len() >= 2);
 }
