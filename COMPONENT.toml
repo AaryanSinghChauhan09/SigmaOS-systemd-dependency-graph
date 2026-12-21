@@ -7,7 +7,7 @@ description = "systemd dependency graph"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-systemd-dependency-graph"]
 depends_on = []
 
 [maturity]
