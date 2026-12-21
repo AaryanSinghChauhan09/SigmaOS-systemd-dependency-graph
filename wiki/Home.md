@@ -4,7 +4,7 @@ systemd dependency graph
 
 ## Overview
 
-`SigmaOS-systemd-dependency-graph` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-systemd-dependency-graph` — systemd dependency graph. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
