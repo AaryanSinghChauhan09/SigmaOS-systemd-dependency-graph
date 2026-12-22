@@ -4,7 +4,7 @@ systemd dependency graph
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-systemd-dependency-graph`
 - **Maturity:** Implemented
 - **Language:** rust
 
