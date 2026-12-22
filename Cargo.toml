@@ -3,7 +3,7 @@ name = "SigmaOS-systemd-dependency-graph"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS systemd-dependency-graph component - init_system"
+description = "systemd dependency graph"
 
 [lib]
 name = "systemd_dependency_graph"
