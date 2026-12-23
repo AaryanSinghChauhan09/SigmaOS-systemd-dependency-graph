@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-systemd-dependency-graph` code, tests
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-systemd-dependency-graph" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
