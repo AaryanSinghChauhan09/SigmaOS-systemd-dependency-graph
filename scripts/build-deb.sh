@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: systemd dependency graph
- systemd dependency graph
+ SigmaOS component: systemd dependency graph
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
