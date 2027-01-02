@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-systemd-dependency-graph"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-systemd-dependency-graph" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_systemd_dependency_graph" \
         "${STAGE}/usr/bin/sigmaos-systemd-dependency-graph"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-systemd-dependency-graph/copyright"
